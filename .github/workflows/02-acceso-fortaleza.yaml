@@ -1,5 +1,6 @@
 name: Acceso a la Fortaleza Prohibida
-on: push
+on: 
+    workflow_dispatch:
 
 jobs:
     acceso-a-la-fortaleza:
