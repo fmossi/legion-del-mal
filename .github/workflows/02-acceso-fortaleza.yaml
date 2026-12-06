@@ -11,6 +11,5 @@ jobs:
                 echo "Agente ${{github.actor}} ha llegado a la Fortaleza Prohibida"
                 echo ""
                 echo "Buscar los archivos de la Legión"
-                ls -la
                 echo ""
                 echo " pero que paso? no hay nada"
